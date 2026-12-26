@@ -10,7 +10,7 @@ Software engineer at IBM · agentic AI for IBM Z and z/OS · Raleigh, NC
 
 **Currently:** z Platform Evaluation Team (zPET) — installing IBM's z/OS AI products, running them hard, and fixing what breaks before customers see it.
 
-**Home lab:** two-node inference cluster — ~9 quantized GGUF models across an AMD GPU and NPU, llama.cpp behind litellm, all Ansible.
+**Home lab:** two-node inference cluster — Models spread across an AMD GPU and NPU, llama.cpp behind litellm, all Ansible.
 
 **Writing & talks:** [justinlargo.com](https://justinlargo.com) · [zPET blog](https://community.ibm.com/community/user/blogs/justin-largo1) — agentic engineering, spec-driven development, self-hosting models.
 
